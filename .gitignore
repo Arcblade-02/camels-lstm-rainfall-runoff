@@ -1,0 +1,17 @@
+# Data
+data/
+*.nc
+
+# Outputs
+outputs/
+*.npy
+*.pt
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS / Editor
+.DS_Store
+.vscode/
